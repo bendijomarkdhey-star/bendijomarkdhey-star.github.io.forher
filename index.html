@@ -1,0 +1,148 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Secret Website</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- FLOATING HEARTS -->
+    <div class="hearts">
+        <span style="left:10%; animation-delay:0s;">💖</span>
+        <span style="left:30%; animation-delay:2s;">💗</span>
+        <span style="left:50%; animation-delay:4s;">💕</span>
+        <span style="left:70%; animation-delay:1s;">💞</span>
+        <span style="left:90%; animation-delay:3s;">💓</span>
+    </div>
+
+    <!-- LOGIN PAGE -->
+    <div class="login-page" id="loginPage">
+
+        <div class="login-box">
+
+            <h1>Enter the secret code</h1>
+
+            <input type="password" id="password" placeholder="••••••">
+
+            <button onclick="login()">Enter</button>
+
+            <p id="error"></p>
+
+        </div>
+
+    </div>
+
+    <!-- MAIN WEBSITE -->
+    <div class="container hidden" id="mainSite">
+
+        <nav>
+            <button onclick="showTab('letter')">💌 Love Letter</button>
+            <button onclick="showTab('music')">🎵 Music</button>
+            <button onclick="showTab('notes')">📝 Notes</button>
+            <button onclick="showTab('confession')">🖤 Confessions</button>
+        </nav>
+
+        <!-- LETTER -->
+        <div class="tab active" id="letter">
+
+            <div class="card">
+
+                <h2>My Dearest</h2>
+
+                <p>
+                    Every day with you feels like a beautiful dream that I never want to wake up from.
+                    Your smile brightens my darkest days, and your laughter is my favorite melody.
+                    No matter where life takes us, always remember that my heart belongs to you forever.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- MUSIC -->
+        <div class="tab" id="music">
+
+            <div class="card">
+
+                <h2>Songs that remind me of you</h2>
+
+                <div class="song">🎵 Starting over again — natalie cole</div>
+                <div class="song">🎵 Seasons — wave to earth</div>
+                <div class="song">🎵 Love — wave to earth</div>
+                <div class="song">🎵 glimpse of us — joji</div>
+                <div class="song">🎵 Alexandra — reality club</div>
+                <div class="song">🎵 Heavy — The marias</div>
+                <div class="song">🎵 Toronto 2014 — daniel caesar</div>
+                <div class="song">🎵 Transform — daniel caesar</div>
+                <div class="song">🎵 Who knows — daniel caesar</div>
+                <div class="song">🎵 Television/ so far so good — rex orange country</div>
+                <div class="song">🎵 Best friend — rex orange country</div>
+                <div class="song">🎵 Amazing — rex orange country</div>
+                <div class="song">🎵 Secret door — arctic monkeys</div>
+                <div class="song">🎵 No.1 party anthem — arctic monkeys</div>
+
+            </div>
+
+        </div>
+
+        <!-- NOTES -->
+        <div class="tab" id="notes">
+
+            <div class="card">
+
+                <h2>Little Notes</h2>
+
+                <div class="notes">
+
+                    <div class="note">
+                        You are my favorite notification 💕
+                    </div>
+
+                    <div class="note">
+                        Thank you for existing 🌸
+                    </div>
+
+                    <div class="note">
+                        I love every little thing about you 💖
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CONFESSION -->
+        <div class="tab" id="confession">
+
+            <div class="card">
+
+                <h2>Anonymous Confession</h2>
+
+                <textarea id="confessionInput" placeholder="Write your confession..."></textarea>
+
+                <button class="post-btn" onclick="postConfession()">
+                    Post Confession
+                </button>
+
+            </div>
+
+            <div class="confession-list" id="confessionList"></div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
